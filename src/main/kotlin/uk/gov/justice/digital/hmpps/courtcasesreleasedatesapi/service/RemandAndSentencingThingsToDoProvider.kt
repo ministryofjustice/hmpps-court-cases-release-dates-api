@@ -26,12 +26,11 @@ class RemandAndSentencingThingsToDoProvider(
       ThingToDo(
         title = "Enter information from a new $warrantType warrant",
         message = """
-          <p>A new $warrantType warrant has been added from Common Platform.</p>
-          <p>This relates to <strong>${it.hearingThingsToDoData.courtCaseReference} heard on ${it.hearingThingsToDoData.hearingDate} (${it.hearingThingsToDoData.hearingType})</strong>.</p>
-          <p>Review and add information from the warrant.</p>
+          <p>A $warrantType warrant for <strong>${it.hearingThingsToDoData.courtCaseReference} on ${it.hearingThingsToDoData.hearingDate} has been added.
+          You can review or edit the sentencing warrant information before saving.</p>
         """.trimIndent(),
         messageIsHtml = true,
-        buttonText = "Review $warrantType warrant",
+        buttonText = "Review auto-populated information",
         buttonHref = serviceConfig.uiUrl + "/person/$prisonerId/review-new-documents/${it.hearingThingsToDoData.hearingId}/landing" + if (it.hearingThingsToDoData.courtCaseUuid != null) "/existing-case" else "",
         type = ThingToDoType.NEW_HMCTS_WARRANT,
       )

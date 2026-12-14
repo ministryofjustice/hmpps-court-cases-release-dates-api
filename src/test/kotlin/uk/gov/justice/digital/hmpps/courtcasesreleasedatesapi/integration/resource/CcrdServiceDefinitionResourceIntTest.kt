@@ -875,8 +875,8 @@ class CcrdServiceDefinitionResourceIntTest : SqsIntegrationTestBase() {
                 "thingsToDo": {
                   "things": [{
                     "title":"Enter information from a new remand warrant",
-                    "message":"<p>A new remand warrant has been added from Common Platform.</p>\n<p>This relates to <strong>ABC123 heard on 2026-01-01 (Bail hearing)</strong>.</p>\n<p>Review and add information from the warrant.</p>",
-                    "buttonText":"Review remand warrant",
+                    "message":"<p>A remand warrant for <strong>ABC123 on 2026-01-01 has been added.\nYou can review or edit the sentencing warrant information before saving.</p>",
+                    "buttonText":"Review auto-populated information",
                     "buttonHref":"http://localhost:8001/person/AB1234AB/review-new-documents/60466893-a289-4ba9-be8e-c9377731472c/landing",
                     "type":"NEW_HMCTS_WARRANT",
                     "messageIsHtml": true
@@ -950,8 +950,8 @@ class CcrdServiceDefinitionResourceIntTest : SqsIntegrationTestBase() {
                 "thingsToDo": {
                   "things": [{
                     "title":"Enter information from a new sentencing warrant",
-                    "message":"<p>A new sentencing warrant has been added from Common Platform.</p>\n<p>This relates to <strong>ABC123 heard on 2026-01-01 (Sentencing hearing)</strong>.</p>\n<p>Review and add information from the warrant.</p>",
-                    "buttonText":"Review sentencing warrant",
+                    "message":"<p>A sentencing warrant for <strong>ABC123 on 2026-01-01 has been added.\nYou can review or edit the sentencing warrant information before saving.</p>",
+                    "buttonText":"Review auto-populated information",
                     "buttonHref":"http://localhost:8001/person/AB1234AB/review-new-documents/60466893-a289-4ba9-be8e-c9377731472c/landing/existing-case",
                     "type":"NEW_HMCTS_WARRANT",
                     "messageIsHtml": true
