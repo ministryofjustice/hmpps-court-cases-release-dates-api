@@ -26,7 +26,7 @@ class RemandAndSentencingThingsToDoProvider(
       ThingToDo(
         title = "Enter information from a new $warrantType warrant",
         message = """
-          <p>A $warrantType warrant for <strong>${it.hearingThingsToDoData.courtCaseReference} on ${it.hearingThingsToDoData.hearingDate} has been added.
+          <p>A $warrantType warrant for <strong>${it.hearingThingsToDoData.courtCaseReference} on ${it.hearingThingsToDoData.hearingDate}</strong> has been added.
           You can review or edit the sentencing warrant information before saving.</p>
         """.trimIndent(),
         messageIsHtml = true,
